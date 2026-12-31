@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b20">
+<title>For Falaq — Happy New Year 2027</title>
+<style>
+:root{--gold:#f4d38a;--pink:#f1bfd1;--ink:#090b20;--muted:#d8d0df}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Georgia,'Times New Roman',serif;color:#fff7ed}
+body{min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#39315f 0%,#191b3c 42%,#080b1e 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.7;background-image:radial-gradient(2px 2px at 12% 18%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 72% 14%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 88% 44%,#f8d98b 50%,transparent 60%),radial-gradient(1px 1px at 32% 70%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 55% 35%,#fff 50%,transparent 60%);background-size:240px 220px}
+#stars{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.star{position:absolute;color:#ffe6a8;animation:twinkle 2.8s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.2;transform:scale(.7)}to{opacity:1;transform:scale(1.2)}}
+.app{position:relative;z-index:1;max-width:680px;min-height:100vh;margin:auto;padding:22px 18px 30px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.page{display:none;width:100%;animation:enter .65s ease both}.page.active{display:block}
+@keyframes enter{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
+.kicker{font:10px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(43px,12vw,76px);line-height:1.03;font-weight:normal;color:var(--gold);margin:16px 0;text-shadow:0 0 28px #f4d38a55}
+h2{font-size:clamp(31px,8vw,46px);font-weight:normal;color:var(--gold);margin:12px 0 18px}
+p{font-size:17px;line-height:1.75;color:#f5eaf0}
+.sub{max-width:470px;margin:0 auto;color:#ddd5e6}
+.ornament{font-size:42px;margin:12px 0;filter:drop-shadow(0 0 14px #f8d98b77)}
+.btn{border:1px solid #f8d98b99;background:linear-gradient(135deg,#ffe6a9,#d9aa59);color:#171329;padding:14px 23px;border-radius:999px;font-weight:bold;font-size:14px;letter-spacing:.3px;margin:22px 6px 0;box-shadow:0 8px 28px #e8bd6040;cursor:pointer}
+.btn.ghost{background:#ffffff0b;color:#ffe7b0;border-color:#f8d98b66}
+.btn:active{transform:scale(.97)}
+.dots{display:flex;justify-content:center;gap:7px;margin-top:28px}
+.dot{width:6px;height:6px;border-radius:50%;background:#77718b}.dot.on{background:var(--gold);box-shadow:0 0 9px var(--gold)}
+.frame{border:1px solid #f8d98b66;border-radius:23px;padding:23px 20px;background:linear-gradient(145deg,#ffffff12,#ffffff05);box-shadow:0 18px 50px #0004;backdrop-filter:blur(7px);max-width:540px;margin:18px auto 0}
+.letter{text-align:left;font-size:16px;line-height:1.9;color:#f8eff1}
+.letter p{font-size:16px;line-height:1.9;margin:0 0 15px}
+.bangla{font-family:"Noto Serif Bengali","Nirmala UI",serif;color:#ffe1a1;font-size:20px;line-height:1.8;text-align:center;margin:17px 0 4px}
+.translation{font:11px Arial,sans-serif;color:#c9c0d7;letter-spacing:.2px;text-align:center}
+.countbox{display:flex;justify-content:center;gap:10px;margin:24px 0}
+.unit{min-width:68px;padding:13px 8px;border:1px solid #f8d98b66;border-radius:15px;background:#ffffff0a}
+.num{font: bold 25px Arial,sans-serif;color:var(--gold)}.unit small{display:block;font:9px Arial,sans-serif;letter-spacing:1px;color:#cfc6d8;margin-top:5px}
+.envelope{font-size:85px;filter:drop-shadow(0 0 20px #eecb8b66);animation:bob 2.5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-9px)}}
+.signature{text-align:right;color:var(--gold);font-style:italic;margin-top:18px}
+.footer{font:9px Arial,sans-serif;letter-spacing:2px;color:#aaa3bd;margin-top:28px}
+.firework{position:fixed;pointer-events:none;font-size:25px;animation:burst 1.8s ease-out forwards;z-index:3}
+@keyframes burst{0%{opacity:0;transform:scale(.2) translateY(20px)}30%{opacity:1}100%{opacity:0;transform:scale(2.2) translateY(-100px)}}
+@media(max-width:370px){.frame{padding:19px 15px}.countbox{gap:6px}.unit{min-width:59px}.num{font-size:22px}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<main class="app">
+<section class="page active" id="p0">
+ <div class="kicker">A little surprise, made for you</div>
+ <div class="ornament">✧ 🌙 ✧</div>
+ <h1>Happy New<br>Year <span style="white-space:nowrap">2027</span></h1>
+ <p class="sub">Some wishes are too special for an ordinary message… so this little surprise is just for you, Falaq. ♡</p>
+ <div class="envelope">💌</div>
+ <button class="btn" onclick="go(1)">Open your surprise ♡</button>
+ <div class="dots"><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+</section>
+
+<section class="page" id="p1">
+ <div class="kicker">Before the new chapter begins</div>
+ <div class="ornament">⏳ ✨</div>
+ <h2>A brand new beginning</h2>
+ <p class="sub">A new year means 365 new chances to smile, learn, grow, dream and make beautiful memories.</p>
+ <div class="frame">
+  <div class="kicker">Counting down to 2027</div>
+  <div class="countbox">
+   <div class="unit"><span class="num" id="days">---</span><small>DAYS</small></div>
+   <div class="unit"><span class="num" id="hours">--</span><small>HOURS</small></div>
+   <div class="unit"><span class="num" id="mins">--</span><small>MINUTES</small></div>
+   <div class="unit"><span class="num" id="secs">--</span><small>SECONDS</small></div>
+  </div>
+  <p style="font-size:13px;margin:0;color:#d8d0df">Until midnight, 1 January 2027 · Your device's local time</p>
+ </div>
+ <button class="btn" onclick="go(2)">Let the magic begin ✨</button>
+ <div class="dots"><i class="dot"></i><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+</section>
+
+<section class="page" id="p2">
+ <div class="kicker">A wish across the miles</div>
+ <div class="ornament">🎆 ✨ 🎇</div>
+ <h1 style="font-size:clamp(39px,10vw,62px)">Welcome,<br>2027!</h1>
+ <p class="sub">May this year open its doors to peace, bright opportunities and moments that make your heart feel light.</p>
+ <div class="frame">
+  <div style="font-size:24px;color:var(--gold)">For Falaq, with warm wishes ♡</div>
+  <p style="font-size:15px;margin-bottom:0">Different places, one beautiful sky above us — sending a little happiness your way tonight.</p>
+ </div>
+ <button class="btn" onclick="go(3); fireworks()">There's a message for you ♡</button>
+ <div class="dots"><i class="dot"></i><i class="dot"></i><i class="dot on"></i><i class="dot"></i><i class="dot"></i></div>
+</section>
+
+<section class="page" id="p3">
+ <div class="kicker">A few words from the heart</div>
+ <h2>Dear Falaq ♡</h2>
+ <div class="frame letter">
+  <p>Sabse pehle, tumhein naye saal ki bohat bohat mubarakbaad! 🌙</p>
+  <p>Dua hai ke Allah tumhare liye 2027 ko khushiyon, sehat, sukoon aur kamyabi ka saal banaye. Tumhari har nek khwahish poori ho, har mushkil aasaan ho, aur tumhare ghar mein hamesha rehmat aur barkat rahe. Ameen.</p>
+  <p>Aur ek chhoti si romantic si baat… naye saal ki khoobsurati sirf calendar badalne mein nahi, balki un logon mein hoti hai jo zindagi ko aur khoobsurat bana dete hain. Tumhari muskurahat bhi unhi khoobsurat cheezon mein se ek hai. ❤️</p>
+  <p>Allah kare aane wale din tumhare liye itne hi haseen hon jitni haseen tumhari muskurahat hai. Khush rehna, apna khayal rakhna, aur apne saare khwab poore karna.</p>
+  <div class="signature">With warm wishes,<br>Qaisar ♡</div>
+ </div>
+ <button class="btn" onclick="go(4)">One wish in Bangla 🇧🇩</button>
+ <div class="dots"><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot on"></i><i class="dot"></i></div>
+</section>
+
+<section class="page" id="p4">
+ <div class="kicker">A little Bangla wish, especially for you</div>
+ <div class="ornament">🌸 ✨ 🌸</div>
+ <h2>শুভ নববর্ষ, Falaq!</h2>
+ <div class="frame">
+  <div class="bangla">নতুন বছর তোমার জীবনে সুখ, শান্তি আর অফুরন্ত ভালোবাসা নিয়ে আসুক।</div>
+  <div class="translation">May the new year bring happiness, peace and endless love into your life.</div>
+  <p style="margin-top:22px">Aur meri taraf se ek aakhri dua: Allah tumhein hamesha apni hifazat mein rakhe, tumhari zindagi ko noor se bhar de, aur 2027 tumhare liye yaadgaar bana de. Ameen. 🤍</p>
+ </div>
+ <div class="ornament">✨ 🤍 ✨</div>
+ <h2 style="font-size:29px">Keep smiling, Falaq!</h2>
+ <p class="sub">May your year be as lovely as the hopes you carry into it.</p>
+ <button class="btn" onclick="go(0)">Replay the surprise ↻</button>
+ <div class="dots"><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot on"></i></div>
+</section>
+<div class="footer">A SMALL NEW YEAR SURPRISE · 2027</div>
+</main>
+<script>
+const pages=[...document.querySelectorAll('.page')];
+function go(n){pages.forEach((p,i)=>p.classList.toggle('active',i===n));window.scrollTo({top:0,behavior:'smooth'});}
+function tick(){
+ const target=new Date('2027-01-01T00:00:00');
+ let diff=target-new Date(); if(diff<0)diff=0;
+ const d=Math.floor(diff/86400000),h=Math.floor(diff/3600000)%24,m=Math.floor(diff/60000)%60,s=Math.floor(diff/1000)%60;
+ document.getElementById('days').textContent=String(d).padStart(2,'0');
+ document.getElementById('hours').textContent=String(h).padStart(2,'0');
+ document.getElementById('mins').textContent=String(m).padStart(2,'0');
+ document.getElementById('secs').textContent=String(s).padStart(2,'0');
+}
+tick();setInterval(tick,1000);
+const stars=document.getElementById('stars');
+for(let i=0;i<38;i++){let e=document.createElement('span');e.className='star';e.textContent=i%4?'✦':'·';e.style.left=Math.random()*100+'%';e.style.top=Math.random()*100+'%';e.style.fontSize=(7+Math.random()*11)+'px';e.style.animationDelay=(Math.random()*3)+'s';stars.appendChild(e);}
+function fireworks(){for(let i=0;i<18;i++){let e=document.createElement('span');e.className='firework';e.textContent=['✦','✨','✧','♡'][i%4];e.style.left=(8+Math.random()*84)+'%';e.style.top=(25+Math.random()*45)+'%';document.body.appendChild(e);setTimeout(()=>e.remove(),1900);}}
+</script>
+</body>
+</html>
